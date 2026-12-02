@@ -299,4 +299,4 @@ console.log(correct.greet());
 const fixed = { name: "Ravi", marks: 80 };
 console.log(fixed.name);
 fixed.getMarks = function () { return this.marks; };
-console.log(fixed.getMarks());
+console.log(fixed.getMarks);
